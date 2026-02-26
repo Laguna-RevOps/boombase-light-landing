@@ -1,14 +1,14 @@
-const logos = ["Acme Corp", "Globex", "Initech", "Umbrella", "Wonka", "Stark"];
+const logos = ["Accenture", "Critical Mass", "Loymark", "Magnetic North", "Globant"];
 
 const LogoStrip = () => (
-  <section className="py-12 border-y border-border bg-secondary/50">
+  <section className="py-10 border-y border-border">
     <div className="container">
-      <p className="text-center text-xs font-semibold uppercase tracking-widest text-muted-foreground mb-8">
-        Trusted by teams at
+      <p className="text-xs font-semibold uppercase tracking-widest text-muted-foreground mb-6 text-center">
+        Trusted by
       </p>
-      <div className="flex flex-wrap items-center justify-center gap-x-12 gap-y-4">
+      <div className="flex flex-wrap items-center justify-center gap-x-14 gap-y-4">
         {logos.map((name) => (
-          <span key={name} className="font-display text-lg font-semibold text-muted-foreground/60 select-none">
+          <span key={name} className="text-lg font-bold text-foreground/30 select-none">
             {name}
           </span>
         ))}
