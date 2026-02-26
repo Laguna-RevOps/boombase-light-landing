@@ -6,23 +6,23 @@ import {
 } from "@/components/ui/accordion";
 
 const faqs = [
-  { q: "Is there a free plan?", a: "Yes — Boombit Base is free for up to 5 team members with unlimited projects. Paid plans unlock advanced analytics, SSO, and priority support." },
-  { q: "How does Boombit compare to Jira?", a: "Boombit is purpose-built for speed. Less configuration, faster onboarding, and a modern UI your team will actually enjoy using." },
-  { q: "Can I import from other tools?", a: "Absolutely. We support one-click imports from Asana, Trello, Notion, Linear, and CSV." },
-  { q: "Is my data secure?", a: "Enterprise-grade encryption at rest and in transit, SOC 2 Type II certified, and GDPR compliant." },
-  { q: "Do you offer an API?", a: "Yes — a full REST and GraphQL API with webhooks, so you can build custom workflows on top of Boombit." },
+  { q: "How fast can you deploy a team?", a: "Most delivery pods are assembled and embedded within 10–15 business days, depending on role complexity and stack requirements." },
+  { q: "What time zones do your engineers work in?", a: "Our nearshore teams are based in Latin America, covering ET, CT, and PT working hours with real-time overlap." },
+  { q: "Do you replace our internal team?", a: "No — we augment. Our engineers plug into your existing workflows, tools, and rituals as an extension of your team." },
+  { q: "How does pricing work?", a: "Transparent monthly rates per engineer with no hidden fees. Download our pricing guide for detailed breakdowns by role and seniority." },
+  { q: "What if a team member isn't the right fit?", a: "We offer a rapid replacement guarantee. If someone isn't meeting expectations, we swap them out within days — no penalties." },
 ];
 
 const FaqSection = () => (
-  <section id="faq" className="py-24 md:py-32 bg-secondary/50">
+  <section id="faq" className="py-24 md:py-32 bg-surface-alt">
     <div className="container max-w-2xl">
-      <h2 className="font-display text-3xl md:text-4xl font-bold text-center text-foreground mb-12">
-        Frequently asked questions
+      <h2 className="text-3xl md:text-4xl font-bold text-center text-foreground mb-12">
+        Frequently asked <span className="font-accent font-normal text-primary">questions</span>
       </h2>
       <Accordion type="single" collapsible className="space-y-3">
         {faqs.map((f, i) => (
-          <AccordionItem key={i} value={`faq-${i}`} className="border border-border rounded-lg px-5 bg-background">
-            <AccordionTrigger className="text-left font-medium text-foreground hover:no-underline">
+          <AccordionItem key={i} value={`faq-${i}`} className="border border-border rounded-xl px-5 bg-background">
+            <AccordionTrigger className="text-left font-semibold text-foreground hover:no-underline">
               {f.q}
             </AccordionTrigger>
             <AccordionContent className="text-muted-foreground leading-relaxed">
