@@ -6,7 +6,7 @@ const Hero = () => (
     <div className="container relative z-10 flex flex-col md:flex-row items-center gap-12 md:gap-16">
       <div className="flex-1 max-w-2xl">
         <h1 className="text-4xl sm:text-5xl md:text-[3.5rem] font-bold leading-[1.1] tracking-tight text-foreground animate-fade-up">
-          Deploy elite developers, DevOps, QA, and data teams{" "}
+          Deploy elite developers, engineers, DevOps, QA, and data teams{" "}
           <span className="font-accent text-primary">
             —fast and without long-term risk.
           </span>
